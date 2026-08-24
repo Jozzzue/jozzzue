@@ -7,3 +7,5 @@ Actualmente cursando Sistemas Operativos II.
 * 💻 **Lenguajes** Español, con suerte.
 * 🎮 **Gaming** En mi tiempo libre juego a [Tu juego favorito].
 * 📺 **Series/Anime** Actualmente viendo tu serie favorita.
+
+change
